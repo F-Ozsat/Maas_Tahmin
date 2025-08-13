@@ -5,9 +5,9 @@ Proje Amacı
 Bu projenin temel amacı, çalışanların deneyim yılı faktörüne dayanarak maaşlarını öngören bir model geliştirmektir. Proje, veri keşfi, ön işleme, model eğitimi ve değerlendirme adımlarını içerir.
 
 Dosyalar
-Employee_Salary_Prediction.ipynb: Projenin tamamını içeren Jupyter Notebook dosyasıdır. Veri analizi, model seçimi, eğitim ve değerlendirme adımları bu dosya içinde yer almaktadır.
+main.ipynb: Projenin tamamını içeren Jupyter Notebook dosyasıdır. Veri analizi, model seçimi, eğitim ve değerlendirme adımları bu dosya içinde yer almaktadır.
 
-employee_salary.csv: Modelin eğitilmesi için kullanılan ham veri setini içeren CSV dosyasıdır.
+Employee_Salary2.csv: Modelin eğitilmesi için kullanılan ham veri setini içeren CSV dosyasıdır.
 
 README.md: Bu dosyadır. Projenin genel bir özetini sunar.
 
@@ -16,7 +16,7 @@ Projeyi yerel makinenizde çalıştırmak için aşağıdaki adımları izleyin:
 
 Proje dosyalarını GitHub deponuzdan klonlayın.
 
-git clone https://github.com/KullaniciAdiniz/DepoAdiniz.git
+git clone https://github.com/F-Ozsat/Maas_Tahmin
 
 Gerekli kütüphaneleri yükleyin. Bu proje için temel olarak Pandas, Numpy, Scikit-learn ve Matplotlib kütüphaneleri kullanılmıştır.
 
